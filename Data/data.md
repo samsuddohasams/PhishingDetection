@@ -38,4 +38,4 @@ After filtering, we obtained **953 phishing emails**. These emails were first cl
 
 <!-- Replace the path below with the actual image filename/path in your repository. -->
 
-![Dataset Overview](images/dataset_overview.png)
+![Dataset Overview](../images/dataset_overview.png)
