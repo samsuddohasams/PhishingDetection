@@ -9,7 +9,7 @@ Project Information Doc File: [LINK](https://docs.google.com/document/d/1at5j4L2
 
 ## Project Progress
 - Presentation Date: 16 Oct, 26
-- Presentation Slide: [LINK](https://docs.google.com/presentation/d/1McTU48Kl9CLt5CgiMNScpKNB04EjlFXb-oeK8I2yWdE/edit?slide=id.g3fb95b38477_3_128#slide=id.g3fb95b38477_3_128)
+- Presentation Slide: [LINK](https://docs.google.com/presentation/d/1gFFG9_0fxrvirQgAHpeLEQA95LT_zNEFN_6swyya91s/edit?usp=sharing)
 - Report Submission: 18 Oct, 26
 
 ## Dataset and Code
