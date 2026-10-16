@@ -12,4 +12,11 @@ Project Information Doc File: [LINK](https://docs.google.com/document/d/1at5j4L2
 - Presentation Slide: [LINK](https://docs.google.com/presentation/d/1gFFG9_0fxrvirQgAHpeLEQA95LT_zNEFN_6swyya91s/edit?usp=sharing)
 - Report Submission: 18 Oct, 26
 
+## Feedback on Progress Presentation (16 Oct):
+- Motivation and novelty of our work
+- Challenges of identyfying phishing email in this stage as AI is everywhere
+- Need validation of rewrote email using gemini for preparing dataset
+- Add prompt of rewriting the email
+- Explain how XAI will work
+
 ## Dataset and Code
