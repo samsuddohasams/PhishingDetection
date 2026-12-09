@@ -8,8 +8,8 @@ Course project submission.
 
 ## Team
 
-| Name | Role | Affiliation | Email |
-|---|---|---|---|
+| Name | Affiliation | Email |
+|---|---|---|
 | *Md Samsuddoha* |*Department of Computer Science, University of Alabama* | *msamsuddoha@crimson.ua.edu* |
 | *Md Safayat Hossen* | *Department of Computer Science, University of Alabama* | *mhossen11@crimson.ua.edu*  |
 
