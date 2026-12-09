@@ -10,8 +10,8 @@ Course project submission.
 
 | Name | Role | Affiliation | Email |
 |---|---|---|---|
-| *Md Samsuddoha* |*Department of Computer Science, University of Alabama* | *msamsuddoha@crimson.ua..edu* |
-| *Md Safayat Hossen* | *Department of Computer Science, University of Alabama* | *mhossen11@crimson.ua..edu* * |
+| *Md Samsuddoha* |*Department of Computer Science, University of Alabama* | *msamsuddoha@crimson.ua.edu* |
+| *Md Safayat Hossen* | *Department of Computer Science, University of Alabama* | *mhossen11@crimson.ua.edu*  |
 
 *Supervisor:* *Dr. Tu Le, Assistant Professor, Department of Computer Science, University of Alabama*
 
