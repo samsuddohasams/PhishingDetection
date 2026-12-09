@@ -1,0 +1,10 @@
+model,measure,delta,lo,hi,n,broke,fixed,p_value
+LR,delta_acc,-0.0733,-0.1033,-0.0467,300,,,
+LR,delta_recall,-0.14,-0.1933,-0.0867,300,,,
+LR,mcnemar before vs after,,,,300,22.0,0.0,4.76837158203125e-07
+SVM,delta_acc,-0.0533,-0.08,-0.03,300,,,
+SVM,delta_recall,-0.1,-0.1533,-0.0533,300,,,
+SVM,mcnemar before vs after,,,,300,16.0,0.0,3.0517578125e-05
+modernbert,delta_acc,-0.03,-0.06,-0.0033,300,,,
+modernbert,delta_recall,-0.0933,-0.14,-0.0467,300,,,
+modernbert,mcnemar before vs after,,,,300,15.0,6.0,0.0783538818359375

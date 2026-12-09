@@ -1,0 +1,55 @@
+family,model,split,stratum,n_pairs,detector_correct,detector_splits,detector_inverts,mean_margin
+classical,LR,A_pair_random,judges separate,410,0.99,0.99,0.0,0.898
+classical,LR,A_pair_random,judges cannot separate,358,0.93,0.93,0.0,0.805
+classical,LR,B_cluster_cv,judges separate,2594,0.916,0.917,0.0,0.774
+classical,LR,B_cluster_cv,judges cannot separate,2391,0.798,0.8,0.003,0.636
+classical,LR,C_logo,judges separate,2594,0.956,0.956,0.0,0.828
+classical,LR,C_logo,judges cannot separate,2391,0.822,0.824,0.002,0.676
+classical,NB,A_pair_random,judges separate,410,0.983,0.983,0.0,0.948
+classical,NB,A_pair_random,judges cannot separate,358,0.894,0.894,0.0,0.827
+classical,NB,B_cluster_cv,judges separate,2594,0.84,0.84,0.0,0.777
+classical,NB,B_cluster_cv,judges cannot separate,2391,0.683,0.684,0.002,0.611
+classical,NB,C_logo,judges separate,2594,0.953,0.953,0.0,0.901
+classical,NB,C_logo,judges cannot separate,2391,0.798,0.798,0.0,0.735
+classical,RF,A_pair_random,judges separate,410,0.954,0.954,0.0,0.631
+classical,RF,A_pair_random,judges cannot separate,358,0.883,0.885,0.003,0.509
+classical,RF,B_cluster_cv,judges separate,521,0.879,0.879,0.0,0.513
+classical,RF,B_cluster_cv,judges cannot separate,475,0.804,0.806,0.002,0.445
+classical,RF,C_logo,judges separate,580,0.84,0.841,0.002,0.461
+classical,RF,C_logo,judges cannot separate,484,0.558,0.562,0.004,0.325
+classical,SVM,A_pair_random,judges separate,410,0.993,0.993,0.0,0.512
+classical,SVM,A_pair_random,judges cannot separate,358,0.933,0.933,0.0,0.432
+classical,SVM,B_cluster_cv,judges separate,2594,0.917,0.917,0.0,0.411
+classical,SVM,B_cluster_cv,judges cannot separate,2391,0.803,0.806,0.004,0.323
+classical,SVM,C_logo,judges separate,2594,0.959,0.959,0.0,0.443
+classical,SVM,C_logo,judges cannot separate,2391,0.828,0.83,0.002,0.346
+encoder,deberta-base,A_pair_random,judges separate,410,0.995,0.995,0.0,0.994
+encoder,deberta-base,A_pair_random,judges cannot separate,358,0.955,0.955,0.0,0.954
+encoder,deberta-base,C_logo,judges separate,2594,0.954,0.954,0.0,0.952
+encoder,deberta-base,C_logo,judges cannot separate,2391,0.837,0.841,0.004,0.834
+encoder,modernbert-base,A_pair_random,judges separate,410,0.99,0.99,0.0,0.99
+encoder,modernbert-base,A_pair_random,judges cannot separate,358,0.964,0.964,0.0,0.957
+encoder,modernbert-base,C_logo,judges separate,2594,0.948,0.948,0.0,0.943
+encoder,modernbert-base,C_logo,judges cannot separate,2391,0.807,0.807,0.0,0.801
+encoder,roberta-base,A_pair_random,judges separate,410,0.988,0.988,0.0,0.988
+encoder,roberta-base,A_pair_random,judges cannot separate,358,0.955,0.955,0.0,0.953
+judge,GPT-4.1,A_pair_random,judges separate,410,1.0,1.0,0.0,0.9
+judge,GPT-4.1,A_pair_random,judges cannot separate,358,0.394,0.402,0.008,0.362
+judge,Phi-4,A_pair_random,judges separate,410,1.0,1.0,0.0,0.862
+judge,Phi-4,A_pair_random,judges cannot separate,358,0.36,0.369,0.008,0.311
+llm_detector,granite-4.0-tiny,A_pair_random,judges separate,410,0.783,0.785,0.002,0.719
+llm_detector,granite-4.0-tiny,A_pair_random,judges cannot separate,358,0.5,0.503,0.003,0.456
+llm_detector,olmo-3-7b,A_pair_random,judges separate,410,0.841,0.841,0.0,0.81
+llm_detector,olmo-3-7b,A_pair_random,judges cannot separate,358,0.48,0.483,0.003,0.46
+paraphrase_attack,LR_original,A_pair_random,judges separate,77,0.987,0.987,0.0,0.898
+paraphrase_attack,LR_original,A_pair_random,judges cannot separate,73,0.986,0.986,0.0,0.849
+paraphrase_attack,LR_paraphrased,A_pair_random,judges separate,77,0.922,0.922,0.0,0.771
+paraphrase_attack,LR_paraphrased,A_pair_random,judges cannot separate,73,0.753,0.753,0.0,0.628
+paraphrase_attack,SVM_original,A_pair_random,judges separate,77,1.0,1.0,0.0,0.517
+paraphrase_attack,SVM_original,A_pair_random,judges cannot separate,73,0.986,0.986,0.0,0.453
+paraphrase_attack,SVM_paraphrased,A_pair_random,judges separate,77,0.935,0.935,0.0,0.391
+paraphrase_attack,SVM_paraphrased,A_pair_random,judges cannot separate,73,0.836,0.836,0.0,0.308
+paraphrase_attack,modernbert_original,A_pair_random,judges separate,77,0.974,0.974,0.0,0.983
+paraphrase_attack,modernbert_original,A_pair_random,judges cannot separate,73,0.945,0.945,0.0,0.955
+paraphrase_attack,modernbert_paraphrased,A_pair_random,judges separate,77,0.896,0.896,0.0,0.905
+paraphrase_attack,modernbert_paraphrased,A_pair_random,judges cannot separate,73,0.904,0.904,0.0,0.901

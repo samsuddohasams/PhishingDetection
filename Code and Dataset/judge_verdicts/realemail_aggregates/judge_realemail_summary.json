@@ -1,0 +1,19 @@
+{
+ "n": 2995,
+ "phi": {
+  "recall": 0.8441,
+  "fpr": 0.0607,
+  "balanced": 0.8917
+ },
+ "gpt": {
+  "recall": 0.9873,
+  "fpr": 0.014,
+  "balanced": 0.9866
+ },
+ "judge_kappa_real": 0.7957,
+ "disagreements": {
+  "n": 306,
+  "phi_correct": 0.0359,
+  "gpt_correct": 0.9641
+ }
+}

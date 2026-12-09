@@ -1,0 +1,12 @@
+probe,n,n_features,acc_mean,acc_sd,note,tier,freeze_hash,run_id
+shape only (casing/punct/digits),13649,1067,0.781,0.003,all letters collapsed to case markers; zero lexical content,3,126026391b2b78ae,20261119_052210
+syntax skeleton (fn words + X),13649,3513,0.856,0.006,content words -> X; word order and grammatical frame retained,3,126026391b2b78ae,20261119_052210
+structure stats only (13 numeric),13649,13,0.672,0.008,"length, sentence count, punctuation rates, caps ratio, fn-word ratio",3,126026391b2b78ae,20261119_052210
+ALL style combined,13649,4593,0.873,0.004,"shape + skeleton + structure, still zero content words",3,126026391b2b78ae,20261119_052210
+  skeleton | generator=gemma,2978,1781,0.857,0.005,per-generator register tell,3,126026391b2b78ae,20261119_052210
+  skeleton | generator=llama,3799,2842,0.958,0.004,per-generator register tell,3,126026391b2b78ae,20261119_052210
+  skeleton | generator=mistral,3455,2810,0.884,0.009,per-generator register tell,3,126026391b2b78ae,20261119_052210
+  skeleton | generator=qwen,3417,2215,0.851,0.012,per-generator register tell,3,126026391b2b78ae,20261119_052210
+  skeleton | arm=matched,9970,3751,0.841,0.006,register tell by design arm,3,126026391b2b78ae,20261119_052210
+  skeleton | arm=shared_grounding,909,1596,0.827,0.012,register tell by design arm,3,126026391b2b78ae,20261119_052210
+  skeleton | arm=unmatched,2770,2573,0.845,0.008,register tell by design arm,3,126026391b2b78ae,20261119_052210

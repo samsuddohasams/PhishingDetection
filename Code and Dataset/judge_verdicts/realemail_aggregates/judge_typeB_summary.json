@@ -1,0 +1,10 @@
+{
+ "judge": "microsoft/phi-4",
+ "n": 4000,
+ "phishing_recall": 0.742,
+ "legit_fpr": 0.062,
+ "by_source": {
+  "enron_ham|legitimate": 0.938,
+  "phishing_pot|phishing": 0.742
+ }
+}

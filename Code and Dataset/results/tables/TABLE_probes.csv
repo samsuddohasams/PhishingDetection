@@ -1,0 +1,9 @@
+probe,n,acc_mean,acc_sd
+length only,13649,0.526,0.003
+placeholder tokens only,13649,0.546,0.004
+generator identity only,13649,0.502,0.003
+function words only,13649,0.779,0.005
+subject only (arm=matched),909,0.828,0.041
+subject only (arm=unmatched),909,0.783,0.02
+subject only (arm=topic_confounded),909,0.961,0.01
+subject only (arm=shared_grounding),909,0.835,0.033

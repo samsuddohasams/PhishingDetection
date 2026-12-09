@@ -1,0 +1,17 @@
+model_a,model_b,stratum,n,acc_a,acc_b,b_better,a_better,p_value
+classical/SVM,encoder/modernbert-base,"split A, all",2060,0.982,0.9854,27,20,0.38169339766321275
+classical/SVM,encoder/modernbert-base,non-decidable pairs,716,0.9665,0.9818,18,7,0.043285250663757324
+classical/SVM,classical/LR,"split A, all",2060,0.982,0.9796,1,6,0.125
+classical/SVM,classical/LR,non-decidable pairs,716,0.9665,0.9651,1,2,1.0
+classical/SVM,encoder/deberta-base,"split A, all",2060,0.982,0.9854,22,15,0.3240086000878364
+classical/SVM,encoder/deberta-base,non-decidable pairs,716,0.9665,0.9777,16,8,0.15158963203430176
+encoder/modernbert-base,encoder/deberta-base,"split A, all",2060,0.9854,0.9854,14,14,1.0
+encoder/modernbert-base,encoder/deberta-base,non-decidable pairs,716,0.9818,0.9777,6,9,0.6072387695312499
+classical/SVM,llm_detector/olmo-3-7b,"split A, all",2060,0.982,0.8277,12,330,1.0185112827792921e-81
+classical/SVM,llm_detector/olmo-3-7b,non-decidable pairs,716,0.9665,0.7388,8,171,6.103979864072578e-41
+encoder/modernbert-base,llm_detector/olmo-3-7b,"split A, all",2060,0.9854,0.8277,14,339,4.684565776742248e-82
+encoder/modernbert-base,llm_detector/olmo-3-7b,non-decidable pairs,716,0.9818,0.7388,5,179,1.3956733652494036e-46
+llm_detector/olmo-3-7b,llm_detector/granite-4.0-tiny,"split A, all",2060,0.8277,0.8121,128,160,0.06755991734205782
+llm_detector/olmo-3-7b,llm_detector/granite-4.0-tiny,non-decidable pairs,716,0.7388,0.7486,61,54,0.5760121204363972
+llm_detector/olmo-3-7b,judge/Phi-4,"split A, all",2060,0.8277,0.8417,127,98,0.06170761574218007
+llm_detector/olmo-3-7b,judge/Phi-4,non-decidable pairs,716,0.7388,0.676,30,75,1.3153673146192197e-05

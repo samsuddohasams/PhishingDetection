@@ -1,0 +1,23 @@
+family,model,stratum,n_pairs,discriminates,lo,hi
+classical,LR,judges separate,410,0.9902,0.9843,0.9963
+classical,LR,judges cannot separate,358,0.9302,0.9107,0.9502
+classical,NB,judges separate,410,0.9829,0.9732,0.9924
+classical,NB,judges cannot separate,358,0.8939,0.869,0.9196
+classical,RF,judges separate,410,0.9537,0.938,0.9698
+classical,RF,judges cannot separate,358,0.8827,0.8584,0.9095
+classical,SVM,judges separate,410,0.9927,0.988,1.0
+classical,SVM,judges cannot separate,358,0.933,0.9138,0.9524
+encoder,deberta-base,judges separate,410,0.9951,0.992,1.0
+encoder,deberta-base,judges cannot separate,358,0.9553,0.939,0.9721
+encoder,modernbert-base,judges separate,410,0.9902,0.9843,0.9963
+encoder,modernbert-base,judges cannot separate,358,0.9637,0.9494,0.978
+encoder,roberta-base,judges separate,410,0.9878,0.9805,0.9962
+encoder,roberta-base,judges cannot separate,358,0.9553,0.9397,0.9729
+judge,GPT-4.1,judges separate,410,1.0,1.0,1.0
+judge,GPT-4.1,judges cannot separate,358,0.3939,0.3527,0.4317
+judge,Phi-4,judges separate,410,1.0,1.0,1.0
+judge,Phi-4,judges cannot separate,358,0.3603,0.3219,0.3991
+llm_detector,granite-4.0-tiny,judges separate,410,0.7829,0.7527,0.8134
+llm_detector,granite-4.0-tiny,judges cannot separate,358,0.5,0.4589,0.5388
+llm_detector,olmo-3-7b,judges separate,410,0.8415,0.8142,0.8684
+llm_detector,olmo-3-7b,judges cannot separate,358,0.4804,0.44,0.5197

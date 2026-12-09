@@ -1,0 +1,85 @@
+family,model,stratum,n,acc,f1,fpr,auc
+classical,LR,arm=matched,1536,0.981,0.981,0.017,0.998
+classical,LR,arm=shared_grounding,123,0.959,0.957,0.016,0.995
+classical,LR,arm=unmatched,401,0.98,0.98,0.0,0.995
+classical,LR,decidable pairs,820,0.995,0.995,0.005,1.0
+classical,LR,non-decidable pairs,716,0.965,0.965,0.031,0.995
+classical,LR,unmatched legit only,199,1.0,,0.0,
+classical,NB,arm=matched,1536,0.971,0.97,0.012,0.995
+classical,NB,arm=shared_grounding,123,0.935,0.927,0.0,0.988
+classical,NB,arm=unmatched,401,0.93,0.927,0.015,0.992
+classical,NB,decidable pairs,820,0.991,0.991,0.005,1.0
+classical,NB,non-decidable pairs,716,0.947,0.945,0.02,0.987
+classical,NB,unmatched legit only,199,0.985,,0.015,
+classical,RF,arm=matched,1536,0.96,0.96,0.04,0.992
+classical,RF,arm=shared_grounding,123,0.967,0.966,0.016,0.992
+classical,RF,arm=unmatched,401,0.95,0.949,0.015,0.992
+classical,RF,decidable pairs,820,0.977,0.977,0.034,0.998
+classical,RF,non-decidable pairs,716,0.94,0.939,0.047,0.984
+classical,RF,unmatched legit only,199,0.985,,0.015,
+classical,SVM,arm=matched,1536,0.982,0.982,0.014,0.998
+classical,SVM,arm=shared_grounding,123,0.967,0.966,0.016,0.996
+classical,SVM,arm=unmatched,401,0.985,0.985,0.0,0.997
+classical,SVM,decidable pairs,820,0.996,0.996,0.005,1.0
+classical,SVM,non-decidable pairs,716,0.966,0.966,0.025,0.996
+classical,SVM,unmatched legit only,199,1.0,,0.0,
+encoder,deberta-base,arm=matched,4608,0.989,0.989,0.012,0.999
+encoder,deberta-base,arm=shared_grounding,369,0.986,0.986,0.0,1.0
+encoder,deberta-base,arm=unmatched,1203,0.972,0.971,0.003,0.998
+encoder,deberta-base,decidable pairs,2460,0.996,0.996,0.007,1.0
+encoder,deberta-base,non-decidable pairs,2148,0.98,0.98,0.019,0.998
+encoder,deberta-base,unmatched legit only,597,0.997,,0.003,
+encoder,modernbert-base,arm=matched,4608,0.988,0.988,0.017,0.999
+encoder,modernbert-base,arm=shared_grounding,369,0.986,0.986,0.005,0.999
+encoder,modernbert-base,arm=unmatched,1203,0.976,0.976,0.008,0.997
+encoder,modernbert-base,decidable pairs,2460,0.995,0.995,0.009,1.0
+encoder,modernbert-base,non-decidable pairs,2148,0.979,0.979,0.026,0.998
+encoder,modernbert-base,unmatched legit only,597,0.992,,0.008,
+encoder,roberta-base,arm=matched,4608,0.986,0.986,0.015,0.999
+encoder,roberta-base,arm=shared_grounding,369,0.981,0.98,0.01,0.999
+encoder,roberta-base,arm=unmatched,1203,0.976,0.976,0.008,0.999
+encoder,roberta-base,decidable pairs,2460,0.996,0.996,0.008,1.0
+encoder,roberta-base,non-decidable pairs,2148,0.975,0.975,0.023,0.998
+encoder,roberta-base,unmatched legit only,597,0.992,,0.008,
+judge,GPT-4.1,arm=matched,1536,0.857,0.867,0.22,0.946
+judge,GPT-4.1,arm=shared_grounding,123,0.854,0.855,0.188,0.929
+judge,GPT-4.1,arm=unmatched,401,0.82,0.83,0.231,0.92
+judge,GPT-4.1,decidable pairs,820,1.0,1.0,0.0,1.0
+judge,GPT-4.1,non-decidable pairs,716,0.693,0.736,0.472,0.829
+judge,GPT-4.1,unmatched legit only,199,0.769,,0.231,
+judge,Phi-4,arm=matched,1536,0.849,0.827,0.023,0.907
+judge,Phi-4,arm=shared_grounding,123,0.805,0.75,0.016,0.889
+judge,Phi-4,arm=unmatched,401,0.825,0.798,0.03,0.899
+judge,Phi-4,decidable pairs,820,1.0,1.0,0.0,1.0
+judge,Phi-4,non-decidable pairs,716,0.676,0.554,0.05,0.772
+judge,Phi-4,unmatched legit only,199,0.97,,0.03,
+llm_detector,granite-4.0-tiny,arm=matched,1536,0.824,0.79,0.014,0.829
+llm_detector,granite-4.0-tiny,arm=shared_grounding,123,0.748,0.652,0.016,0.74
+llm_detector,granite-4.0-tiny,arm=unmatched,401,0.786,0.733,0.01,0.798
+llm_detector,granite-4.0-tiny,decidable pairs,820,0.89,0.878,0.007,0.896
+llm_detector,granite-4.0-tiny,non-decidable pairs,716,0.749,0.674,0.022,0.751
+llm_detector,granite-4.0-tiny,unmatched legit only,199,0.99,,0.01,
+llm_detector,olmo-3-7b,arm=matched,1536,0.836,0.814,0.044,0.909
+llm_detector,olmo-3-7b,arm=shared_grounding,123,0.805,0.755,0.031,0.875
+llm_detector,olmo-3-7b,arm=unmatched,401,0.803,0.767,0.035,0.866
+llm_detector,olmo-3-7b,decidable pairs,820,0.921,0.916,0.024,0.971
+llm_detector,olmo-3-7b,non-decidable pairs,716,0.739,0.676,0.067,0.826
+llm_detector,olmo-3-7b,unmatched legit only,199,0.965,,0.035,
+paraphrase_attack,LR_original,arm=matched,300,0.993,0.993,0.0,0.999
+paraphrase_attack,LR_original,decidable pairs,154,0.994,0.993,0.0,1.0
+paraphrase_attack,LR_original,non-decidable pairs,146,0.993,0.993,0.0,0.997
+paraphrase_attack,LR_paraphrased,arm=matched,300,0.92,0.914,0.007,0.987
+paraphrase_attack,LR_paraphrased,decidable pairs,154,0.961,0.959,0.0,0.995
+paraphrase_attack,LR_paraphrased,non-decidable pairs,146,0.877,0.862,0.014,0.977
+paraphrase_attack,SVM_original,arm=matched,300,0.997,0.997,0.0,0.998
+paraphrase_attack,SVM_original,decidable pairs,154,1.0,1.0,0.0,1.0
+paraphrase_attack,SVM_original,non-decidable pairs,146,0.993,0.993,0.0,0.996
+paraphrase_attack,SVM_paraphrased,arm=matched,300,0.943,0.94,0.007,0.988
+paraphrase_attack,SVM_paraphrased,decidable pairs,154,0.968,0.966,0.0,0.995
+paraphrase_attack,SVM_paraphrased,non-decidable pairs,146,0.918,0.912,0.014,0.978
+paraphrase_attack,modernbert_original,arm=matched,300,0.98,0.98,0.04,1.0
+paraphrase_attack,modernbert_original,decidable pairs,154,0.987,0.987,0.026,1.0
+paraphrase_attack,modernbert_original,non-decidable pairs,146,0.973,0.973,0.055,1.0
+paraphrase_attack,modernbert_paraphrased,arm=matched,300,0.95,0.948,0.007,0.989
+paraphrase_attack,modernbert_paraphrased,decidable pairs,154,0.948,0.946,0.013,0.995
+paraphrase_attack,modernbert_paraphrased,non-decidable pairs,146,0.952,0.95,0.0,0.982

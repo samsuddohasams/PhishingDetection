@@ -1,0 +1,60 @@
+{
+ "clean": {
+  "dropped_non_ok": 3,
+  "dropped_bracket_placeholder": 1522,
+  "dropped_length": 0,
+  "dropped_non_english": "skipped",
+  "pair_token_normalized": "skipped - testing whether it is needed",
+  "dropped_exact_dup": 0,
+  "dropped_matched_orphans": 920
+ },
+ "shortcut_gate_matched": {
+  "token_presence_acc": 0.531,
+  "length_acc": 0.527,
+  "generator_acc": 0.5
+ },
+ "per_arm_baselines": [
+  {
+   "arm": "matched",
+   "n": 9970,
+   "subject_only": 0.898,
+   "subject_sd": 0.005,
+   "full_text": 0.972,
+   "full_sd": 0.005
+  },
+  {
+   "arm": "unmatched",
+   "n": 2770,
+   "subject_only": 0.829,
+   "subject_sd": 0.017,
+   "full_text": 0.944,
+   "full_sd": 0.004
+  },
+  {
+   "arm": "shared_grounding",
+   "n": 909,
+   "subject_only": 0.837,
+   "subject_sd": 0.022,
+   "full_text": 0.944,
+   "full_sd": 0.014
+  },
+  {
+   "arm": "topic_confounded",
+   "n": 1906,
+   "subject_only": 0.966,
+   "subject_sd": 0.006,
+   "full_text": 0.968,
+   "full_sd": 0.006
+  }
+ ],
+ "rows_by_arm_label": {
+  "matched|legitimate": 4985,
+  "matched|phishing": 4985,
+  "shared_grounding|legitimate": 449,
+  "shared_grounding|phishing": 460,
+  "topic_confounded|legitimate": 1011,
+  "topic_confounded|phishing": 895,
+  "unmatched|legitimate": 1407,
+  "unmatched|phishing": 1363
+ }
+}

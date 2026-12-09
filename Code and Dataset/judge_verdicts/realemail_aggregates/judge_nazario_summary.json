@@ -1,0 +1,11 @@
+{
+ "judge": "microsoft/phi-4",
+ "corpus": "nazario_vs_enron",
+ "n": 3000,
+ "phishing_recall": 0.8413,
+ "legit_fpr": 0.0607,
+ "by_source": {
+  "enron_ham|legitimate": 0.9393,
+  "nazario|phishing": 0.8413
+ }
+}

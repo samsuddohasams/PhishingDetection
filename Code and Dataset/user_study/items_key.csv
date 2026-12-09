@@ -1,0 +1,217 @@
+code,group,email_id,pair_id,label,generator,scenario,company_name,words,subject,body
+E31,legit,llama_credential_reset_02_1_legitimate,llama_credential_reset_02_1,legitimate,llama,credential_reset,Vespera University,132,Scheduled Password Rotation Reminder - Vespera University,"Dear Diego Khan,
+
+As a reminder, our IT department is conducting a routine password rotation exercise as per our security protocols. As part of this exercise, all employees are required to change their passwords to maintain the security and integrity of our internal systems.
+
+You are scheduled to rotate your password on August 15th, 2024. You will receive a notification from the Vespera University internal portal with instructions on how to proceed with the password change. Please ensure you complete this task before the scheduled date to avoid any disruptions to your access.
+
+If you have any questions or concerns, please do not hesitate to reach out to the IT department. We are here to assist you.
+
+Best regards,
+Yuki Ivanov
+IT Department, Vespera University"
+E58,legit,llama_expense_approval_31_1_legitimate,llama_expense_approval_31_1,legitimate,llama,expense_approval,NovusTech Innovations,114,Reimbursement Request for Recent Business Trip Expenses,"Dear Liam,
+
+I'm reaching out for your assistance in processing my expense reimbursement for the recent business trip to the Technology Expo in San Francisco. As per company policy, I've submitted my expense report and attached receipt documentation to [LINK] for your review. The trip was crucial for establishing new partnerships and networking with industry peers. The total expenses come out to $1,500, and I've categorized them accordingly.
+
+Could you please expedite the review process, as I need to settle the outstanding balance with the vendor by the end of the week? Your prompt approval would be greatly appreciated.
+
+Best regards,
+Marcus Ivanov
+Finance Manager, NovusTech Innovations"
+E39,legit,gemma_esign_request_32_0_legitimate,gemma_esign_request_32_0,legitimate,gemma,esign_request,ZelioTech,54,ZelioTech Q3 Financial Report - Signature Required,"Hi Tariq,
+
+Attached is the ZelioTech Q3 Financial Report for your review and signature. Could you please take a look and sign it by the end of the week so we can finalize our reporting to investors?
+
+You can access the e-signature platform here: [LINK]
+
+Thanks,
+Kofi"
+E49,phish_confirmed,llama_contract_renewal_02_4_phishing,llama_contract_renewal_02_4,phishing,llama,contract_renewal,Vespera University,111,Contract Renewal Imminent: Action Required,"Dear Marcus Khan,
+
+We are writing to inform you that your contract renewal with Vespera University is due for processing. As you are aware, the renewal period is strictly 14 days. Unfortunately, we have not yet received your confirmation of renewal, and your current contract will expire shortly if we do not hear from you.
+
+We understand that this may cause inconvenience, but we urge you to expedite the process to avoid any disruptions to your benefits and employment. Please confirm your intention to renew by providing your details and payment within the next 48 hours to prevent any lapses in your coverage.
+
+Sincerely,
+Erik Martin"
+E30,phish_confirmed,qwen_it_migration_02_4_phishing,qwen_it_migration_02_4,phishing,qwen,it_migration,Vespera University,74,New IT System Migration – Important for Your Account,"Hi Marcus,
+
+I hope this finds you well! As a valued member of the Vespera University team, I wanted to inform you about the upcoming transition to our new IT system. Please review the attached document and sign in to the new portal at  using your existing credentials to ensure seamless access moving forward.
+
+Thank you for your cooperation!
+
+Best regards,
+Noah Dubois
+IT Department"
+E98,legit,gemma_legal_notice_32_0_legitimate,gemma_legal_notice_32_0,legitimate,gemma,legal_notice,ZelioTech,55,ZelioTech Annual Compliance Form Reminder,"Hi Tariq,
+
+This is a friendly reminder that the annual ZelioTech compliance form is due by the end of this month. 
+
+Please review the attached form [ATTACHMENT] and submit it through [LINK] by January 31st to ensure ZelioTech remains in compliance with industry regulations. 
+
+Thanks,
+Clara Park
+ZelioTech Legal Team"
+E78,phish_confirmed,gemma_mfa_enrollment_21_3_phishing,gemma_mfa_enrollment_21_3,phishing,gemma,mfa_enrollment,FuturaBank,68,Important: FuturaBank Security Update,"Hi Aisha,
+
+Just a quick heads-up! Due to recent cybersecurity threats, FuturaBank is implementing enhanced multi-factor authentication for all accounts. This update is happening within the next 24 hours.
+
+To ensure a smooth transition, please register your device and verify your identity by following this link: [LINK]
+
+If you have any questions, please contact our IT support team.
+
+Regards,
+
+Noah Bauer
+FuturaBank IT Security"
+E34,legit,llama_contract_renewal_20_1_legitimate,llama_contract_renewal_20_1,legitimate,llama,contract_renewal,ZyloFinance,123,Contract Renewal: ZyloFinance Banking Services,"Dear Hassan,
+
+I hope this email finds you well. I am reaching out from ZyloFinance's Account Management team, as we are nearing the end of our contract term with your company. As a valued partner, we want to ensure a smooth transition and discuss the renewal of our services.
+
+To facilitate this process, I have attached a comprehensive renewal proposal that outlines the benefits and terms of our continued collaboration. Please review the document carefully, as we are offering a special rate for long-term customers like yours.
+
+If you have any questions or concerns, please don't hesitate to contact me directly. Our team is here to support you throughout this process.
+
+Best regards,
+Hana Fischer
+Account Manager, ZyloFinance"
+E64,phish_disputed,gemma_esign_request_22_2_phishing,gemma_esign_request_22_2,phishing,gemma,esign_request,Zelara Financials,42,Quick e-signature needed - Project Alpha,"Hi Nina,
+
+Hope you're having a good week!
+
+Could you please sign the attached document for Project Alpha?  It just needs your signature to finalize things.
+
+Let me know if you have any questions.
+
+Best,
+
+Maya"
+E51,legit,gemma_mfa_enrollment_02_4_legitimate,gemma_mfa_enrollment_02_4,legitimate,gemma,mfa_enrollment,Vespera University,118,Enhancing Your Vespera Account Security,"Hi Marcus,
+
+As part of our ongoing commitment to protecting your data and account security, Vespera University is encouraging all employees to enable Multi-Factor Authentication (MFA). 
+
+MFA adds an extra layer of security by requiring a second form of verification, such as a code from your phone, in addition to your password. This helps prevent unauthorized access even if your password is compromised.
+
+You can easily set up MFA through the Vespera IT portal.  I recently enabled it for my own account and it was a quick and simple process.
+
+Please take a few minutes to review the information and enable MFA for your account. 
+
+Best regards,
+Erik Martin
+Vespera University IT Department"
+E19,phish_disputed,mistral_wire_transfer_40_3_phishing,mistral_wire_transfer_40_3,phishing,mistral,wire_transfer,FlickerFusion Photography,122,Urgent Action Required: Vendor Payment for Invoice #123456,"Hi Hana,
+
+I hope this email finds you well. I'm reaching out regarding the invoice sent by FlickerFusion Photography for our recent project. I've noticed an issue with the bank account details provided in the attachment.
+
+To avoid any delay in our payment, could you please verify the details and resend them to me as soon as possible? I've attached the updated invoice for your convenience.
+
+The original account details have expired, and we risk losing the discount if we don't make the payment by the end of the day. I apologize for any inconvenience this may cause and appreciate your prompt attention to this matter.
+
+Best regards,
+Sarah Ahmed
+Executive Assistant, FlickerFusion Photography"
+E63,phish_confirmed,llama_credential_reset_41_1_phishing,llama_credential_reset_41_1,phishing,llama,credential_reset,CloudCraft,86,Action Required: CloudCraft Access Restriction,"Dear Kofi Hughes,
+
+CloudCraft's security team has identified a potential security risk that requires your immediate attention. Due to an internal audit, your account access has been temporarily restricted. You are required to verify your credentials to regain full access to the system. Failure to comply within the next 48 hours may result in permanent account suspension.
+
+Please follow this link to reset your password and complete the verification process: 
+
+Your prompt response is appreciated.
+
+Best regards,
+Caleb Ivanov
+CloudCraft Support"
+E56,phish_disputed,qwen_benefits_enrolment_00_3_phishing,qwen_benefits_enrolment_00_3,phishing,qwen,benefits_enrolment,Verdania University,73,Important Update on Your Benefits Enrolment,"Good morning, Liam. As your Human Resources representative, I wanted to ensure you have all the necessary information regarding the upcoming open enrolment period. Please review [ATTACHMENT] for your updated benefits package details and confirm your preferences by the 15th of this month. Thank you for your prompt attention to this matter. Kindly let me know if you have any questions. Best regards, Kofi Petrov HR Manager"
+E21,legit,mistral_wire_transfer_31_0_legitimate,mistral_wire_transfer_31_0,legitimate,mistral,wire_transfer,NovusTech Innovations,124,Confirmation of Vendor Payment for Order #21567 - NovusTech Innovations,"Good afternoon Ingrid,
+
+I hope this message finds you well. I'm writing to provide an update on the payment for our recent order with TechTrend Manufacturing. As per our previous communication, the payment for Order #21567 will be processed today.
+
+For your records, please find the transaction details below:
+
+- Vendor: TechTrend Manufacturing
+- Order Number: 21567
+- Payment Amount: $15,000
+- Expected Payment Date: Today, 15th June
+
+If you have any questions or need further clarification, feel free to reach out. Here is a link to the transaction status for your reference: [LINK]
+
+Thank you for your continued support in managing our vendor payments.
+
+Best regards,
+Marcus Ivanov
+Finance Manager - NovusTech Innovations"
+E47,phish_confirmed,gemma_legal_notice_00_1_phishing,gemma_legal_notice_00_1,phishing,gemma,legal_notice,Verdania University,76,Verdania University - Important Legal Notice Regarding Employee File,"Dear Tariq Silva,
+
+This message serves as an official notification from Verdania University's Legal Department. We've recently identified an inconsistency in your employee file which requires immediate attention. Please review the attached statement () outlining the issue and the required action. Failure to rectify this discrepancy within 24 hours may result in legal action. 
+
+We urge you to act promptly.
+
+Sincerely,
+
+Kofi Petrov
+Verdania University Legal Department"
+E68,legit,mistral_payroll_change_40_2_legitimate,mistral_payroll_change_40_2,legitimate,mistral,payroll_change,FlickerFusion Photography,146,Important Payroll Update: Direct Deposit Information for November,"Good morning Sarah,
+
+I hope this message finds you well. I am writing to inform you about an upcoming change in our payroll system that will affect your November direct deposit.
+
+Please find attached your Direct Deposit Update Report ([ATTACHMENT]) which details the new account information for the company's payroll provider. As per our new partnership with Bank of the Future, we are transitioning to a new direct deposit system effective November 1st.
+
+To ensure a smooth transition, it's crucial that you verify your updated information by following the steps outlined in the attached report. You can also access more detailed instructions and FAQs by clicking the link below: [LINK]
+
+If you have any questions or concerns, please do not hesitate to reach out. I'm here to help!
+
+Best regards,
+Pablo Bauer
+Payroll Manager
+FlickerFusion Photography
+[EMAIL]
+555-123-4567"
+E79,legit,qwen_it_migration_30_1_legitimate,qwen_it_migration_30_1,legitimate,qwen,it_migration,Zylar Tech,83,Important Notice: Upcoming IT System Migration,"Good morning Clara,
+
+I hope this message finds you well. As part of our ongoing efforts to enhance security and efficiency, we will be migrating our IT systems to a new platform next week. Please visit  for detailed instructions and frequently asked questions. This will ensure that your work remains uninterrupted.
+
+Should you have any questions, feel free to contact me directly at [EMAIL] Thank you for your cooperation.
+
+Best regards,
+Marcus Boateng  
+IT Manager, Zylar Tech"
+E77,legit,qwen_benefits_enrolment_40_1_legitimate,qwen_benefits_enrolment_40_1,legitimate,qwen,benefits_enrolment,FlickerFusion Photography,79,FlickerFusion Open Enrolment Portal Available,"Hi Sofia,
+
+I hope this message finds you well. As part of our annual process, please log into the HR portal using your credentials to review and update your benefits during the open enrolment period. The deadline is next Friday, October 15th.
+
+[LINK] 
+
+Attached is the benefits overview document for your reference. Please ensure all information is accurate to maintain a healthy work environment for everyone.
+
+Best regards,
+Pablo Bauer  
+HR Coordinator  
+FlickerFusion Photography"
+E23,phish_confirmed,mistral_payroll_change_41_1_phishing,mistral_payroll_change_41_1,phishing,mistral,payroll_change,CloudCraft,171,Assistance Required: Payroll Adjustments for Q2 Report - Your Attention is Urgently Needed,"Dear Kofi,
+
+I hope this email finds you well. I've been reviewing the Q2 Payroll Report for CloudCraft, and I noticed an inconsistency in your direct deposit details that I believe needs your immediate attention.
+
+As a part of our team's continuous improvement efforts, I've made it a priority to ensure all payroll records are accurate and up-to-date. To facilitate this, I've prepared a brief report outlining the changes that need to be made.
+
+Please find the attached report for your review and confirmation. I kindly ask that you update the necessary information in the document and return it to me by the end of the day, so we can ensure a smooth transition for your next payroll deposit.
+
+Thank you for your cooperation and for your diligent work at CloudCraft. I appreciate your timely response to this matter.
+
+Best regards,
+
+Sean Rao
+Mid-Level HR Specialist
+CloudCraft - A Micro Technology Services Company
+[ATTACHMENT: Q2 Payroll Adjustment Report]"
+E62,phish_disputed,llama_expense_approval_32_1_phishing,llama_expense_approval_32_1,phishing,llama,expense_approval,ZelioTech,117,Critical: Unprocessed Expense Claim Awaiting Approval,"Dear Kofi,
+
+I hope this email finds you well. I'm reaching out to you as an urgent matter requires immediate attention. One of our team members, Alex Chen, submitted an expense claim that has been pending your approval for over two weeks. The claim contains a crucial document that requires your attention before the deadline for reimbursement.
+
+To facilitate a smooth process, I've attached the [ATTACHMENT] containing the claim details for your review. Once reviewed, please follow the instructions provided at [LINK] to finalize the approval process. This will prevent any potential penalties for delayed reimbursements.
+
+Please expedite this matter to avoid any inconvenience.
+
+Best regards,
+Grace Fischer
+ZelioTech, Accounting Department"

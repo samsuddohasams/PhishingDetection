@@ -1,0 +1,51 @@
+{
+  "frozen_at_utc": "2026-11-19T02:49:04Z",
+  "module_version": "1.0",
+  "content_sha256_16": "126026391b2b78ae",
+  "splits_sha256_16": "904b162cf7e7e8f8",
+  "n_pool": 13649,
+  "n_diagnostic_held_out": 1906,
+  "arms": {
+    "matched": 9970,
+    "unmatched": 2770,
+    "shared_grounding": 909
+  },
+  "labels": {
+    "legitimate": 6841,
+    "phishing": 6808
+  },
+  "matched_pairs": 4985,
+  "generators": [
+    "gemma",
+    "llama",
+    "mistral",
+    "qwen"
+  ],
+  "n_scenarios": 28,
+  "pair_discrimination": [
+    {
+      "judge": "phi",
+      "n_pairs": 4985,
+      "discriminates": 0.694,
+      "flags_both": 0.02,
+      "clears_both": 0.283,
+      "inverted": 0.003,
+      "cannot_separate": 0.306
+    },
+    {
+      "judge": "gpt",
+      "n_pairs": 4985,
+      "discriminates": 0.71,
+      "flags_both": 0.225,
+      "clears_both": 0.061,
+      "inverted": 0.004,
+      "cannot_separate": 0.29
+    }
+  ],
+  "decidability_definition": "pair-level: a matched pair is decidable if the judge assigns phishing to the phishing twin and legitimate to the legitimate twin. Threshold-invariant. Replaces the per-email consensus tag.",
+  "filtering_policy": "none. Every row is retained and tagged. Non-discriminated pairs are reported as a diagnostic stratum, never removed.",
+  "diagnostic_arm_excluded_from_pool": "topic_confounded",
+  "split_B_scope": "matched + unmatched only, scenario held out (shared_grounding pairs span scenario)",
+  "split_B_grouping": "connected components over the pair_id <-> cluster graph, so a pair spanning two clusters merges them into one block. Needed because shared_grounding twins sit in different scenarios by design.",
+  "split_C_caveat": "none measured: pair_id is generator-specific in this dataset, so the held-out generator shares 0 pair_ids with training across all folds. LOGO is a clean test of generator-fingerprint generalisation here."
+}
